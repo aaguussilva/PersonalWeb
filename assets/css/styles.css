@@ -12,7 +12,10 @@
     --linea: hsl(var(--tono), 12%, 90%);
     --acento: hsl(var(--tono), 69%, 61%);
     --acento-hover: hsl(var(--tono), 57%, 53%);
-    --acento-texto: hsl(var(--tono), 57%, 53%);
+    --acento-texto: hsl(var(--tono), 60%, 32%);
+    /* Botones: el mismo verde, más oscuro, para que la letra blanca se lea bien */
+    --boton: hsl(var(--tono), 60%, 32%);
+    --boton-hover: hsl(var(--tono), 60%, 26%);
     --acento-suave: hsl(var(--tono), 70%, 93%);
     --sobre-acento: #ffffff;
     --sombra: 0 1px 2px rgb(15 23 42 / .04), 0 8px 24px rgb(15 23 42 / .06);
@@ -92,7 +95,7 @@ svg.relleno { fill: currentColor; stroke: none; }
     top: -3rem;
     z-index: 100;
     padding: .5rem 1rem;
-    background: var(--acento);
+    background: var(--boton);
     color: var(--sobre-acento);
     border-radius: 8px;
 }
@@ -127,8 +130,8 @@ svg.relleno { fill: currentColor; stroke: none; }
 .boton svg { width: 1.125rem; height: 1.125rem; }
 .boton:active { transform: translateY(1px); }
 
-.boton--primario { background: var(--acento); color: var(--sobre-acento); }
-.boton--primario:hover { background: var(--acento-hover); }
+.boton--primario { background: var(--boton); color: var(--sobre-acento); }
+.boton--primario:hover { background: var(--boton-hover); }
 
 .boton--secundario { border-color: var(--linea); background: var(--panel); }
 .boton--secundario:hover { border-color: var(--texto-suave); }
@@ -370,7 +373,7 @@ svg.relleno { fill: currentColor; stroke: none; }
     width: 1.125rem;
     height: 1.125rem;
     border-radius: 50%;
-    background: var(--acento-suave) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2343cb75' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center / .75rem no-repeat;
+    background: var(--acento-suave) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23218342' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center / .75rem no-repeat;
 }
 [data-tema="oscuro"] .lista-check li::before {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2357e089' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E");
